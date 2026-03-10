@@ -13,7 +13,7 @@ let package = Package(
         .binaryTarget(
             name: "V3FFI",
             url: "https://github.com/shellaia/todero-protocol-native/releases/download/v0.0.46/v3_ffi.xcframework.zip",
-            checksum: "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+            checksum: "69d939e144cf8fd89059f8031235a9dc1154a1afdfe304dff0c6476f4cbde297"
         )
     ]
 )
