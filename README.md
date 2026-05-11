@@ -8,7 +8,7 @@ Public Swift Package Manager wrapper for the Todero V3 native runtime.
 - Versions are tagged as `vX.Y.Z`.
 
 ## Updating the package for a new native release
-When `shellaia/todero-protocol-native` publishes a new iOS artifact, this repo must be updated so `Package.swift` points to the new release asset and carries the correct SwiftPM checksum.
+When `shellaia/todero-protocol-native` publishes a new Apple xcframework artifact, this repo must be updated so `Package.swift` points to the new release asset and carries the correct SwiftPM checksum.
 
 The low-level update command is:
 
@@ -82,7 +82,7 @@ Use it only when:
 Before publishing a new wrapper version:
 
 1. Confirm `shellaia/todero-protocol-native` has published the target `vX.Y.Z` release.
-2. Confirm `v3_ffi.xcframework.zip` is publicly downloadable from that release.
+2. Confirm `v3_ffi.xcframework.zip` is publicly downloadable from that release and includes the macOS slice required by this package.
 3. Run `update_package.sh` and verify `Package.swift`.
 4. Commit and push `main`.
 5. Tag `vX.Y.Z` and push the tag.
